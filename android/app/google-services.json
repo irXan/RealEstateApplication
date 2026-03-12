@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "195218222315",
+    "firebase_url": "https://myestate-project-default-rtdb.firebaseio.com",
+    "project_id": "myestate-project",
+    "storage_bucket": "myestate-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:195218222315:android:89300ebe93b3a18709e2ae",
+        "android_client_info": {
+          "package_name": "com.example.realestate_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "195218222315-fiqpgv5412v34fq8mhcq51p5rfm562mq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.realestate_app",
+            "certificate_hash": "27c173f2dcf22be24e623a8e3e9d2ed55d12a4a6"
+          }
+        },
+        {
+          "client_id": "195218222315-99f2var8knbgbqmdaie48rj4dq98p3lt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgRTx5N_-ugzyTpkLSYbDukhHixCI039E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "195218222315-99f2var8knbgbqmdaie48rj4dq98p3lt.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "195218222315-r5j87avkqpd7k24vd2mpke81ddj8d4sf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.realestateApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
